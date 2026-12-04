@@ -40,10 +40,12 @@ console.log("Segunda nota: " +nota2)
 console.log("Tercera nota: " +nota3)
 console.log("Nota media: " +(nota1+nota2+nota3)/3)
 */
-let producto= prompt("Camiseta")
+
+/*let producto= prompt("Camiseta")
 let precio=Number(prompt("15€"))
 let cantidad=Number(prompt("Cantidad"))
 
 console.log("Producto: " +camiseta)
 console.log("Precio del producto: "+precio)
-console.log("Importe total: " +(precio*cantidad))
+console.log("Importe total: " +(precio*cantidad))*/
+
