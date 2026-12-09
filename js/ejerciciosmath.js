@@ -74,6 +74,7 @@ console.log("Córdoba: "+cordoba+"º")
 console.log("Granada: "+granada+"º")
 console.log("Diferencia: "+Math.abs(cordoba-granada))*/
 
+/*
 console.log("======EJERCICIO5======")
 
 let numero1=Math.floor(Math.random()*6)+1
@@ -86,3 +87,32 @@ console.log("Tercer dado: "+numero3)
 console.log("Puntuacion total: "+(numero1+numero2+numero3))
 console.log("Puntuación máxima: "+Math.max(numero1,numero2,numero3))
 console.log("Puntuación mínima: "+Math.min(numero1,numero2,numero3))
+*/
+
+/*let numeromin=Number(prompt("Indique el número mínimo que requiera: "));
+let numeromax=Number(prompt("Indique el número máximo que requiera: "));
+let numero1 = Math.floor(Math.random() * (numeromax-numeromin+1)+numeromin);
+let numero2 = Math.floor(Math.random() * (numeromax-numeromin+1)+numeromin);
+let numero3 = Math.floor(Math.random() * (numeromax-numeromin+1)+numeromin);
+console.log(numero1);
+console.log(numero2);
+console.log(numero3);*/
+
+/*let Excursion=Number(prompt("Cuantas personas asisten: "));
+let bus=50;
+let autobúsnec=Math.ceil(Excursion/bus)
+let plazadis=autobúsnec*bus;
+let plazasli=plazadis-Excursion
+console.log("Personas del autobus: "+Excursion)
+console.log("Plazas por autobus: "+bus)
+console.log("Numero de autobuses: "+autobúsnec)
+console.log("Plazas totales: "+plazadis)
+console.log("Plaza disponibles: "+plazasli)*/
+let segundospedidos=Number(prompt("Indique los segundos que quirara calcular: "))
+let minutos=Math.floor(segundospedidos/60)
+let segundos=segundospedidos%60
+let horas= Math.floor(minutos/60)
+let minutosres=minutos%60
+console.log("Horas: "+horas)
+console.log("Minutos: "+minutosres)
+console.log("Segundos: "+segundos)
