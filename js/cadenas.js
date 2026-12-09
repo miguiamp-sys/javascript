@@ -26,3 +26,4 @@ let apellido=prompt("Indique su apellido: ")
 console.log("Usuario: "+nombre.trim().toLowerCase().substring(0,3)+apellido.trim().toLowerCase().substring(0,3))*/
 
 let frase="JavaScript es divertido. Me gusta JavaScript"
+let frasebuscada=prompt("Indique la palabra que desea buscar: ")
