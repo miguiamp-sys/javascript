@@ -25,5 +25,35 @@ let nombre=prompt("Indique su nombre: ")
 let apellido=prompt("Indique su apellido: ")
 console.log("Usuario: "+nombre.trim().toLowerCase().substring(0,3)+apellido.trim().toLowerCase().substring(0,3))*/
 
-let frase="JavaScript es divertido. Me gusta JavaScript"
-let frasebuscada=prompt("Indique la palabra que desea buscar: ")
+/*
+let frase = prompt("Indique la frase que requiere: ");
+let palabra = prompt("Indique la palabra que desea buscar: ");
+let palabraformateada=palabra.toLowerCase();
+let fraseformateada=frase.toLowerCase();
+let exito = fraseformateada.includes(palabraformateada);
+let primera = fraseformateada.indexOf(palabraformateada);
+let ultima = fraseformateada.lastIndexOf(palabraformateada)
+console.log("Esta es la frase: " + frase);
+console.log("Esta es la palabra a buscar: " + palabra);
+(exito)
+  ? console.log("La palabra si aparece")
+  : console.log("La palabra no aparece");
+
+
+  
+(primera == -1)
+  ? console.log("La palabra no está: ")
+  : console.log("La palabra está en la posición: "+primera);
+
+(primera == ultima)
+    ?console.log("Solo hay una aparición: "+primera)
+    :console.log("La ultima aparicion empieza en: "+ultima);*/
+
+let correo=prompt("Indique su correo electrónico: ").trim().toLowerCase();
+console.log("Correo: "+correo);
+let arroba=correo.indexOf("@");
+let last_dominio=correo.lastIndexOf(".");
+medio = correo.substring(arroba+1,last_dominio);
+console.log("Usuario: "+correo.slice(0,arroba));
+console.log("Dominio: "+correo.slice(arroba,+1));
+console.log("Tipo de correo: "+medio);
