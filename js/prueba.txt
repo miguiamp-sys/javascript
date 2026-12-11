@@ -19,10 +19,18 @@ Es una imagen PNG: false
 Es una imagen SVG: false
 Es una imagen WEB: false
 ---------------------------------------------------------------------*/
-let archivo=prompt("Archivo: ").trim();
-console.log("Nombre del archivo: "+archivo);
-let ubiextension=archivo.lastIndexOf(".");
-let nombre = archivo.substring(0,ubiextension)
-console.log("Nombre: "+nombre)
-let extension = archivo.substring(ubiextension +1)
-console.log("Extension: "+extension)
+
+let archivo = prompt("Archivo: ").trim();
+console.log("Nombre del archivo: " + archivo);
+let ubiextension = archivo.lastIndexOf(".");
+let nombre = archivo.substring(0, ubiextension).toUpperCase();
+console.log("Nombre: " + nombre);
+let extension = archivo.substring(ubiextension + 1).toUpperCase();
+console.log("Extension: " + extension);
+let ex = archivo.includes(+extension);
+
+console.log(extension)
+console.log("Es un JPG: "+("JPG"==extension));
+console.log("Es un PNG: "+("PNG"==extension));
+console.log("Es un SVG: "+("SVG"==extension));
+console.log("Es un WEB: "+("WEB"==extension));

@@ -49,11 +49,28 @@ console.log("Esta es la palabra a buscar: " + palabra);
     ?console.log("Solo hay una aparición: "+primera)
     :console.log("La ultima aparicion empieza en: "+ultima);*/
 
-let correo=prompt("Indique su correo electrónico: ").trim().toLowerCase();
+/*let correo=prompt("Indique su correo electrónico: ").trim().toLowerCase();
 console.log("Correo: "+correo);
 let arroba=correo.indexOf("@");
 let last_dominio=correo.lastIndexOf(".");
 medio = correo.substring(arroba+1,last_dominio);
 console.log("Usuario: "+correo.slice(0,arroba));
 console.log("Dominio: "+correo.slice(arroba,+1));
-console.log("Tipo de correo: "+medio);
+console.log("Tipo de correo: "+medio);*/
+
+/*EJERCICIO 10
+
+let tarjeta=prompt("Indique el número de su tarjeta de crédito: ")
+let numerosecreto="************"+tarjeta.substring(0,11)
+console.log("El número de tarjeta es: "+numerosecreto)*/
+
+/*EJERCICIO 11*/
+let nombre=prompt("Introduce nombre del producto: ").trim();
+let categorias=prompt("Introduce caregoria: ").trim();
+let cat=categorias.toUpperCase().substring(0,3);
+let nom=nombre.toUpperCase().substring(0,3);
+let n1=Math.floor(Math.random()*10);
+let n2=Math.floor(Math.random()*10);
+let n3=Math.floor(Math.random()*10);
+let n4=Math.floor(Math.random()*10);
+console.log(cat+"-"+nom+"-"+n1+n2+n3+n4)
